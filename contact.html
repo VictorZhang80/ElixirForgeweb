@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Elixir Forge | Book a Free Consultation</title>
+  <meta name="description" content="Book a free consultation with Elixir Forge in Adelaide. Tell us what repetitive work you want AI to handle, or email info@ausai.ltd directly.">
+  <meta property="og:title" content="Contact — Elixir Forge">
+  <meta property="og:description" content="Tell us what you would like AI to handle. Book a free consultation with our Adelaide team.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.ausai.ltd/contact.html">
+  <link rel="icon" href="assets/elixir-forge-logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact Elixir Forge",
+      "url": "https://www.ausai.ltd/contact.html",
+      "mainEntity": {
+        "@type": "ProfessionalService",
+        "name": "Elixir Forge",
+        "url": "https://www.ausai.ltd",
+        "email": "info@ausai.ltd",
+        "areaServed": "Australia",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Adelaide",
+          "addressRegion": "SA",
+          "addressCountry": "AU"
+        }
+      }
+    }
+  </script>
+  <script defer src="js/site.js"></script>
+  <script defer src="js/contact.js"></script>
+  <script defer src="js/assistant.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="assets/elixir-forge-logo.webp" alt="Elixir Forge" width="2304" height="1008">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="process.html" class="nav-link">Process</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link" aria-current="page">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Open navigation menu"
+      >
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 6.5H17M3 13.5H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4.5 4.5L15.5 15.5M15.5 4.5L4.5 15.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="nav-mobile" data-nav-drawer aria-label="Mobile navigation" aria-hidden="true">
+      <div class="container">
+        <ul class="nav-mobile-list">
+          <li><a href="index.html" class="nav-mobile-link">Home</a></li>
+          <li><a href="services.html" class="nav-mobile-link">Services</a></li>
+          <li><a href="process.html" class="nav-mobile-link">Process</a></li>
+          <li><a href="about.html" class="nav-mobile-link">About</a></li>
+          <li><a href="contact.html" class="nav-mobile-link" aria-current="page">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="contact-section">
+      <div class="container contact-layout">
+        <div class="contact-card">
+          <h1 class="section-heading">Book a free consultation</h1>
+          <p class="contact-card-lead">
+            Tell us what you would like AI to handle. No technical brief required.
+          </p>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-field">
+              <label for="contact-name" class="form-label">Name</label>
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                class="form-input"
+                autocomplete="name"
+                required
+                aria-describedby="error-contact-name"
+              >
+              <p id="error-contact-name" class="form-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-email" class="form-label">Email</label>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                class="form-input"
+                autocomplete="email"
+                required
+                aria-describedby="error-contact-email"
+              >
+              <p id="error-contact-email" class="form-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-company" class="form-label">
+                Company <span class="form-optional">(optional)</span>
+              </label>
+              <input
+                id="contact-company"
+                name="company"
+                type="text"
+                class="form-input"
+                autocomplete="organization"
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="contact-service" class="form-label">Service of interest</label>
+              <select
+                id="contact-service"
+                name="service"
+                class="form-select"
+                required
+                aria-describedby="error-contact-service"
+              >
+                <option value="general">General enquiry / Not sure yet</option>
+                <option value="ai-assistant">AI Assistant</option>
+                <option value="automation-workflow">Automation and Workflow</option>
+                <option value="ai-marketing">AI Marketing</option>
+                <option value="application-renovation">Application Renovation</option>
+                <option value="security-enhancement">Security Enhancement</option>
+                <option value="ai-strategy">AI Strategy and Consulting</option>
+                <option value="knowledge-data">Knowledge and Data</option>
+                <option value="training-support">Training and Managed AI Support</option>
+              </select>
+              <p id="error-contact-service" class="form-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message" class="form-label">Project details</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                class="form-textarea"
+                placeholder="Tell us briefly about the work, tools, or goals you have in mind."
+                required
+                aria-describedby="error-contact-message"
+              ></textarea>
+              <p id="error-contact-message" class="form-error" hidden></p>
+            </div>
+
+            <div>
+              <button type="submit" class="btn-primary">Book a free consultation</button>
+            </div>
+          </form>
+
+          <div id="contact-status" class="contact-status" role="status" aria-live="polite" hidden></div>
+        </div>
+
+        <aside class="contact-sidebar" aria-label="Direct contact and next steps">
+          <div class="contact-block">
+            <h2 class="contact-block-title">Direct contact</h2>
+            <div class="contact-direct-list">
+              <div class="contact-direct-row">
+                <span class="contact-direct-label">Email</span>
+                <a href="mailto:info@ausai.ltd" class="contact-direct-value">info@ausai.ltd</a>
+              </div>
+              <div class="contact-direct-row">
+                <span class="contact-direct-label">Location</span>
+                <span class="contact-direct-value">Adelaide, South Australia (serving Australia)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <h2 class="contact-block-title">What happens next</h2>
+            <ol class="next-steps-list">
+              <li class="next-step-item">
+                <span class="next-step-num">01</span>
+                <div>
+                  <h3 class="next-step-title">We read your enquiry</h3>
+                  <p class="next-step-copy">
+                    Your message is reviewed directly by our Adelaide team, not an automated sales bot.
+                  </p>
+                </div>
+              </li>
+              <li class="next-step-item">
+                <span class="next-step-num">02</span>
+                <div>
+                  <h3 class="next-step-title">Free consultation</h3>
+                  <p class="next-step-copy">
+                    We set up a practical conversation (online or in Adelaide) to identify where AI pays back first.
+                  </p>
+                </div>
+              </li>
+              <li class="next-step-item">
+                <span class="next-step-num">03</span>
+                <div>
+                  <h3 class="next-step-title">Clear scope before any commitment</h3>
+                  <p class="next-step-copy">
+                    If a build makes sense, you get a plain-English scope and quote upfront. If not, we tell you honestly.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        Elixir Forge <span class="footer-location">· Adelaide, Australia</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="services.html" class="footer-link">Services</a>
+        <a href="process.html" class="footer-link">Process</a>
+        <a href="about.html" class="footer-link">About</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+        <a href="mailto:info@ausai.ltd" class="footer-link">info@ausai.ltd</a>
+      </nav>
+
+      <div class="footer-meta">
+        © 2026 Elixir Forge. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
